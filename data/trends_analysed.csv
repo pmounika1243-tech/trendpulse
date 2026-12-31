@@ -1,0 +1,94 @@
+post_id,title,category,score,num_comments,author,collected_at,engagement,is_popular
+51129195,WhatsApp's metadata collection undermines end-to-end encryption,technology,151,38,rzk,2026-12-31 14:41:14,0.25,False
+51120999,Ladybird is now available for Windows,technology,1135,522,frabjoused,2026-12-31 14:41:14,0.4595070422535211,True
+51127216,"Computer, Please",technology,192,59,handfuloflight,2026-12-31 14:41:15,0.30569948186528495,True
+51129875,California outlaws free AI tools that won't tag your pictures,technology,48,9,Brajeshwar,2026-12-31 14:41:16,0.1836734693877551,False
+51120884,"How LLMs work, an intuitive and visual guide",technology,1005,214,jonathanhuang,2026-12-31 14:41:22,0.21272365805168986,True
+51112272,Oooops they did it again [video],technology,99,41,ndmrs,2026-12-31 14:41:29,0.41,False
+51077779,A rare portrait of the newsroom on the night the Titanic sank,technology,189,127,bookofjoe,2026-12-31 14:41:35,0.6684210526315789,True
+51121955,SpaceX used Anthropic AI to train Grok,technology,513,418,mraniki,2026-12-31 14:41:40,0.8132295719844358,True
+51128612,Request Your Claude Data,technology,257,36,leventhorizon,2026-12-31 14:41:42,0.13953488372093023,True
+51125566,When models prefer what humans strongly reject: Revision in open-ended domains,technology,126,41,stinger,2026-12-31 14:41:49,0.3228346456692913,False
+51122864,Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale,technology,63,28,jjeremycai,2026-12-31 14:41:49,0.4375,False
+51125003,Cryptography's Main-Character-Syndrome Problem,technology,164,104,upofadown,2026-12-31 14:41:58,0.6303030303030303,False
+51129735,WhatsApp's Metadata Collection Undermines End-to-End Encryption,technology,6,0,Brajeshwar,2026-12-31 14:42:00,0.0,False
+51128917,Human directed agent swarm claims to have found a lot of fraud by City of Austin,technology,18,5,theahura,2026-12-31 14:42:12,0.2631578947368421,False
+51129158,Anthropic Claude Desktop Privacy Class Action Complaint,technology,180,43,sdko,2026-12-31 14:42:15,0.23756906077348067,False
+51129541,A Peek into Tech's Misanthropy,technology,9,0,thm,2026-12-31 14:42:16,0.0,False
+51127327,Hacker claims to have leaked data on over 280k Freemasons in the US,technology,7,1,Anon84,2026-12-31 14:42:18,0.125,False
+51102137,Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX,technology,191,53,champike,2026-12-31 14:42:21,0.2760416666666667,True
+51126393,Show HN: A colorful QR-like code w/ 10x text capacity and high distortion resist,technology,11,5,minimaxir,2026-12-31 14:42:23,0.4166666666666667,False
+51128617,Claude sending plain-text chat titles to Sift Science,technology,27,7,dnw,2026-12-31 14:42:24,0.25,False
+51121809,The Big Sleep Theory: When to Sleep in the Era of AI?,technology,22,1,Anon84,2026-12-31 14:42:27,0.043478260869565216,False
+51079151,Show HN: gpucc – An experimental fully GPU-based C compiler,technology,136,68,kklemon,2026-12-31 14:42:33,0.49635036496350365,False
+51115249,Beating Neural Nets with Code,technology,323,98,piyh,2026-12-31 14:42:35,0.30246913580246915,True
+51106581,Japan engineer behind QR code drew inspiration from Go board games with father,technology,397,67,giuliomagnifico,2026-12-31 14:42:40,0.16834170854271358,True
+51129748,"The Global Impact of El Niño, as Shown in NASA Imagery",worldnews,43,5,_Microft,2026-12-31 14:42:42,0.11363636363636363,False
+51076195,ARMing Java: digging into an obscure hardware JVM,worldnews,194,62,mands,2026-12-31 14:42:42,0.31794871794871793,True
+51115743,Surging electricity investment is transforming life in the global south,worldnews,121,161,andsoitis,2026-12-31 14:42:42,1.319672131147541,False
+51127182,Anthropic replaced the spyware Umber Finch with another: Glistening Summit,worldnews,504,126,devy,2026-12-31 14:42:42,0.2495049504950495,True
+51122729,ReactOS introduces hardware resource assignment through arbiters,worldnews,12,0,freelaptops,2026-12-31 14:42:42,0.0,False
+51063549,Taming Reward Seeking in Inkling 2 Small and Mini,worldnews,170,29,tosh,2026-12-31 14:42:59,0.1695906432748538,False
+51105149,The next wave of software innovation will come from removing layers,worldnews,419,280,theanonymousone,2026-12-31 14:43:03,0.6666666666666666,True
+51103021,Ask HN: Why Build a Software Factory?,worldnews,99,119,das_kraken,2026-12-31 14:43:05,1.19,False
+51120164,Spain arrests man suspected of AI-powered cyberattack on traffic authority,worldnews,65,30,danirod,2026-12-31 14:43:21,0.45454545454545453,False
+51128889,"Australia's Woolworths loses $647M in sales to cyberattacks, recovery",worldnews,7,0,latein,2026-12-31 14:43:36,0.0,False
+51121682,Software Isn't Having a Comeback. Cybersecurity Is,worldnews,97,85,speckx,2026-12-31 14:44:02,0.8673469387755102,False
+51072509,"He was one of the world’s most wanted men, so he bought a west African country",worldnews,399,208,bryanrasmussen,2026-12-31 14:44:17,0.52,True
+51111072,ChatGPT refuses to say when Pearl Harbor was attacked to prevent mass shootings,worldnews,34,14,jjmarr,2026-12-31 14:44:32,0.4,False
+51072633,New Collision Attacks on SHA-512,worldnews,653,205,quantumauditlab,2026-12-31 14:44:33,0.31345565749235477,True
+51075346,Jucheware: The Everyday Software of North Korean IT Workers [video],worldnews,117,22,freelaptops,2026-12-31 14:45:13,0.1864406779661017,False
+51070459,Intel GPU D270: Software Ready for Evolving AI Models,worldnews,151,83,peter_d_sherman,2026-12-31 14:45:14,0.5460526315789473,False
+51073734,Tinyapps.org: catalog of <1.44MB software for Windows and Mac,worldnews,435,92,_mpn_,2026-12-31 14:45:19,0.21100917431192662,True
+51121094,Greek PM bans ministers from testifying in spyware case,worldnews,20,2,miohtama,2026-12-31 14:45:26,0.09523809523809523,False
+51080911,My Little Software Factory,worldnews,153,77,jacobobryant,2026-12-31 14:45:37,0.5,False
+51097345,Springer Nature websites offline for days after cyberattack,worldnews,100,48,1659447091,2026-12-31 14:45:42,0.4752475247524752,False
+51088098,Ask HN: What's your optimistic take on software engineering going forward?,worldnews,93,176,entropicboot,2026-12-31 14:45:46,1.872340425531915,False
+51124340,Mobile spyware used to target 2 POLITICO journalists,worldnews,7,0,jruohonen,2026-12-31 14:45:54,0.0,False
+51125565,VRChat now in the global top–15 for PC live service games by concurrent users,worldnews,5,1,SLHamlet,2026-12-31 14:46:07,0.16666666666666666,False
+51111464,Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit,worldnews,53,9,ortusdux,2026-12-31 14:46:17,0.16666666666666666,False
+51120650,Wyoming governor deploys National Guard after string of cyberattacks,worldnews,10,4,hdjY28,2026-12-31 14:46:25,0.36363636363636365,False
+51125868,How to install Anubis on SteamOS,sports,85,35,xena,2026-12-31 14:46:27,0.4069767441860465,False
+51122474,The End of AAA Game Studios,sports,20,16,SunshineTheCat,2026-12-31 14:46:27,0.7619047619047619,False
+51110905,Why is everyone making the same game?,sports,682,492,chungusman,2026-12-31 14:46:27,0.7203513909224012,True
+51126912,Valve killed physical Steam Gift Card,sports,8,5,linuxkernal,2026-12-31 14:46:27,0.5555555555555556,False
+51108165,Ask HN: What is the end game of AI?,sports,68,174,atleastoptimal,2026-12-31 14:46:27,2.5217391304347827,False
+51081936,FM Radio Cartridge for Game Boy,sports,168,26,mindracer,2026-12-31 14:46:27,0.15384615384615385,False
+51085553,Insecure RSA Keys in China's Passport-Issuing Certificates,sports,188,27,hannob,2026-12-31 14:46:41,0.14285714285714285,True
+51085372,I Give Up on Games,sports,482,460,Fraterkes,2026-12-31 14:46:46,0.9523809523809523,True
+51111692,"US judge blocks Kalshi, Coinbase stock perpetuals",sports,14,1,ethanmbrooks,2026-12-31 14:47:54,0.06666666666666667,False
+51108037,Discovery of auroral radio emission from the exoplanet β Pictoris b,science,76,20,taubek,2026-12-31 14:48:00,0.2597402597402597,False
+51095675,REMspace founder Michael Raduga's experiments with lucid dreaming,science,39,18,appropriateask,2026-12-31 14:48:00,0.45,False
+51086611,Anthropic is stealing researchers' work and banning their accounts?,science,2071,595,helsinkiandrew,2026-12-31 14:48:00,0.28716216216216217,True
+51080492,Researchers use RH lean formalization to leap frog Qwens's math abilities,science,167,65,kakedadaba,2026-12-31 14:48:00,0.3869047619047619,False
+51086990,A SpaceX Odyssey: Hacking the Starlink User Terminal,science,321,137,ersinesen,2026-12-31 14:48:00,0.4254658385093168,True
+51065739,Biology won't fall to AI the way math did,science,156,275,riskcomplex,2026-12-31 14:48:00,1.7515923566878981,False
+51114987,Anthropic refused $100k refund to AI researcher,science,44,3,wg0,2026-12-31 14:48:00,0.06666666666666667,False
+51061657,The bitter lesson of biology: Compute doesn’t always win,science,477,522,JohnHammersley,2026-12-31 14:48:00,1.0920502092050208,True
+51111320,Anthropic Uses Scientists' Research While Blocking Their Work,science,42,2,kklisura,2026-12-31 14:48:00,0.046511627906976744,False
+51070392,WorldFlow – Large-scale Text-to-Video Generation in Representation Space,science,110,10,JDDunn9,2026-12-31 14:48:00,0.09009009009009009,False
+51122825,Claude 5.6 now bans genealogical research?,science,122,88,bennydog224,2026-12-31 14:48:00,0.7154471544715447,False
+51128534,We live in a poorly written sci-fi movie,entertainment,133,85,galshaya,2026-12-31 14:48:02,0.6343283582089553,False
+51115721,Show HN: Immortal Rex Chess,entertainment,35,7,hadiaminiv,2026-12-31 14:48:02,0.19444444444444445,False
+51109767,Ask HN: Best short but information dense books?,entertainment,838,542,ex-aws-dude,2026-12-31 14:48:02,0.6460071513706794,True
+51127639,Show HN: 16MB speech recognition in web assembly,entertainment,10,4,low_tech_punk,2026-12-31 14:48:02,0.36363636363636365,False
+51099219,"Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",entertainment,144,61,imshuhao,2026-12-31 14:48:02,0.4206896551724138,False
+51123786,Show HN: I indexed 200k UI components so Claude stops building its own,entertainment,18,2,mishazero,2026-12-31 14:48:02,0.10526315789473684,False
+51104266,"Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",entertainment,249,88,saretup,2026-12-31 14:48:02,0.352,True
+51104864,"Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",entertainment,285,121,JohnLeitch,2026-12-31 14:48:02,0.4230769230769231,True
+51121230,Show HN: Much Faster Rust Compiles,entertainment,24,13,eisbaw,2026-12-31 14:48:02,0.52,False
+51092939,Mosquito biting preferences at a large music festival,entertainment,250,160,bookofjoe,2026-12-31 14:48:02,0.6374501992031872,True
+51124429,"Show HN: Paulette 1, a frontier model with 8 billion experts",entertainment,5,1,adamkumpf,2026-12-31 14:48:02,0.16666666666666666,False
+51121498,"Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts",entertainment,18,3,busymom0,2026-12-31 14:48:02,0.15789473684210525,False
+51113247,Show HN: VG – A heterogeneous parallel language for CPUs and GPUs,entertainment,18,2,virtualkyrie,2026-12-31 14:48:02,0.10526315789473684,False
+51094636,"Show HN: Stem Fission, a new music source separation model",entertainment,158,51,Reubend,2026-12-31 14:48:02,0.32075471698113206,False
+51120331,Show HN: Git Orbit – Your GitHub activity as a pixel-art planet,entertainment,9,6,jskb,2026-12-31 14:48:02,0.6,False
+51098063,DeFormer: Latent-Based Music Source Separation Beyond Four Stems,entertainment,78,26,ChrisArchitect,2026-12-31 14:48:02,0.3291139240506329,False
+51103957,Show HN: A word folding puzzle featuring a daily fox cartoon,entertainment,19,11,pell,2026-12-31 14:48:02,0.55,False
+51102057,Show HN: Night Photography Planner,entertainment,26,3,brianhama,2026-12-31 14:48:02,0.1111111111111111,False
+51093827,Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises,entertainment,83,22,Tomasmillar,2026-12-31 14:48:02,0.2619047619047619,False
+51096951,Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser,entertainment,19,2,omalled,2026-12-31 14:48:02,0.1,False
+51125780,Show HN: I built my ideal keyboard,entertainment,6,0,nianzu,2026-12-31 14:48:02,0.0,False
+51121987,Linux 7.5 Shows Up to 4.2x Improvement from Scalability for Dentry Refcounts,entertainment,15,1,Bender,2026-12-31 14:48:02,0.0625,False
+51111203,Show HN: Live California utility outage scoreboard and 24h storm replay,entertainment,11,3,IntToDouble,2026-12-31 14:48:02,0.25,False
+51102408,Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU,entertainment,27,13,Ama12,2026-12-31 14:48:02,0.4642857142857143,False
